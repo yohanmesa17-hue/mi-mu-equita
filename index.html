@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ánimo — Descarga el ramo</title>
+  <style>
+    body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:linear-gradient(180deg,#0a0014,#220022); color:#fff; font-family:Arial,Helvetica,sans-serif }
+    .card { max-width:700px; width:92%; background:rgba(255,255,255,0.03); padding:20px; border-radius:12px; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.6) }
+    img { max-width:100%; height:auto; border-radius:10px; display:block; margin:0 auto 16px }
+    .buttons { display:flex; gap:10px; justify-content:center }
+    a.btn, button.btn { padding:10px 14px; border-radius:10px; font-weight:600; border:0; cursor:pointer; text-decoration:none }
+    a.btn { background:linear-gradient(90deg,#ff9ccf,#ff6fb1); color:#111 }
+    button.btn { background:transparent; border:1px solid rgba(255,255,255,0.12); color:#fff }
+    footer { margin-top:12px; font-size:13px; opacity:0.9 }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Ánimo mi muñequita 💐</h1>
+    <img id="ramo" src="bouquet.png" alt="Ramo" />
+    <div class="buttons">
+      <a class="btn" href="bouquet.png" download="ramo_lirios.png">Descargar imagen</a>
+      <button class="btn" onclick="openImage()">Abrir imagen</button>
+    </div>
+    <footer>En iPhone: si la descarga no inicia, abre la imagen y usa "Compartir → Guardar imagen".</footer>
+  </div>
+
+  <script>
+    function openImage(){ 
+      const url = document.getElementById('ramo').src;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
